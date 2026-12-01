@@ -1,4 +1,36 @@
 {
-  "updatedAt": "2026-11-30T12:08:55+00:00",
-  "jobs": []
+  "updatedAt": "2026-12-01T19:50:14+00:00",
+  "jobs": [
+    {
+      "title": "Sr. Java Fullstack Developer (Pune)",
+      "company": "T-Systems ICT India Private",
+      "location": "Pune, Maharashtra",
+      "posted": "~20 hours ago",
+      "age_label": "~20 hours ago",
+      "postedAt": "20 hours ago",
+      "source": "Google Jobs (Jobrapido.com)",
+      "match": 88,
+      "missing": [
+        "ci/cd",
+        "jenkins",
+        "kafka"
+      ],
+      "skills": [
+        "java",
+        "spring boot",
+        "spring",
+        "hibernate",
+        "react",
+        "javascript",
+        "sql",
+        "git"
+      ],
+      "url": "https://in.jobrapido.com/jobpreview/6628403340860456960?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "applyUrl": "https://in.jobrapido.com/jobpreview/6628403340860456960?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "text": "Sr. Java Fullstack Developer (Pune) **Job Description**As a Sr. Java Fullstack Developer with 5 to 8 years of experience at T-Systems ICT India Pvt. Ltd., your responsibilities will include:- Developing and maintaining backend services using Java, Spring Boot, and Hibernate- Building and maintaining user interface components using React.js, JavaScript ES6, and modern build tools (Webpack, Babel)- Designing and implementing RESTful and GraphQL APIs, integrating them into full-stack applications- Creating reusable components and front-end libraries for scalability and maintainability- Translating UI/UX designs and wireframes into high-quality, responsive code using HTML5 and CSS3- Implementing state management solutions using Redux or Context API- Developing and executing unit test cases, en",
+      "workMode": "Not stated",
+      "experience": "Not stated",
+      "salary": "Not stated"
+    }
+  ]
 }
