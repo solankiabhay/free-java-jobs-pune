@@ -1,32 +1,4 @@
 {
-  "updatedAt": "2026-12-04T03:31:50+00:00",
-  "jobs": [
-    {
-      "title": "Senior Software Engineer -Fullstack",
-      "company": "NielsenIQ",
-      "location": "Pimpri-Chinchwad, Maharashtra",
-      "posted": "~10 hours ago",
-      "age_label": "~10 hours ago",
-      "postedAt": "10 hours ago",
-      "source": "Google Jobs (LinkedIn)",
-      "match": 88,
-      "missing": [
-        "angular",
-        "azure",
-        "postgresql"
-      ],
-      "skills": [
-        "java",
-        "spring boot",
-        "spring",
-        "microservices"
-      ],
-      "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-fullstack-at-nielseniq-4325622293?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-      "applyUrl": "https://in.linkedin.com/jobs/view/senior-software-engineer-fullstack-at-nielseniq-4325622293?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-      "text": "Senior Software Engineer -Fullstack Job Description Senior Engineer-Java Full stack Pune Responsibilities Write complex, maintainable code to develop scalable, flexible, and user-friendly applications, using Java, Spring boot technologies leveraging the Java services and Angular for front endDesign and develop highly available, low latency, cloud-native applications Participate in full Software Development Life Cycle (SDLC) of the cloud based Big Data Solution - conceptualize, design, develop, test and deploy Qualifications Must Have: 7 to 10 years of applicable software engineering experienceStrong fundamentals with experience in back-end in object-oriented programming, including proficiency in Java, Springboot and RBMSStrong foundational expertise in front-end technologies including Angu",
-      "workMode": "Not stated",
-      "experience": "Not stated",
-      "salary": "Not stated"
-    }
-  ]
+  "updatedAt": "2026-12-05T11:05:44+00:00",
+  "jobs": []
 }
