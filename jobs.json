@@ -1,4 +1,28 @@
 {
-  "updatedAt": "2026-12-06T10:45:54+00:00",
-  "jobs": []
+  "updatedAt": "2026-12-07T11:59:28+00:00",
+  "jobs": [
+    {
+      "title": "Java Developer @ Infosys (Pune)",
+      "company": "Infosys",
+      "location": "Pune, Maharashtra",
+      "posted": "~12 hours ago",
+      "age_label": "~12 hours ago",
+      "postedAt": "12 hours ago",
+      "source": "Google Jobs (Jobrapido.com)",
+      "match": 100,
+      "missing": [],
+      "skills": [
+        "java",
+        "spring boot",
+        "spring",
+        "hibernate"
+      ],
+      "url": "https://in.jobrapido.com/jobpreview/3528094237763567616?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "applyUrl": "https://in.jobrapido.com/jobpreview/3528094237763567616?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "text": "Java Developer @ Infosys (Pune) ## Job highlights - 4-12 years experience in Java, Core Java, J2EE, Spring Boot, Hibernate with Btech/BE, Mtech/ME, BCA/MCA, or BSC/MSC - Develop and maintain Java-based applications using Spring Boot and Hibernate Job description: Hiring Java Developer with experience range 4 to 12 Years Skills: Java, Core Java, J2EE, Spring boot,Hibernate Education: Btech/BE, Mtech/ME, BCA/MCA, BSC/MSC Location: Bangalore/Pune/Hyderabad/Chennai/Chandigarh",
+      "workMode": "Not stated",
+      "experience": "Not stated",
+      "salary": "Not stated"
+    }
+  ]
 }
