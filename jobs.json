@@ -1,25 +1,115 @@
 {
-  "updatedAt": "2026-12-07T11:59:28+00:00",
+  "updatedAt": "2026-12-08T13:37:33+00:00",
   "jobs": [
     {
-      "title": "Java Developer @ Infosys (Pune)",
-      "company": "Infosys",
+      "title": "Java Full Stack Developer - React",
+      "company": "Krazy Mantra HR Solutions Pvt. Ltd.",
       "location": "Pune, Maharashtra",
-      "posted": "~12 hours ago",
-      "age_label": "~12 hours ago",
-      "postedAt": "12 hours ago",
-      "source": "Google Jobs (Jobrapido.com)",
-      "match": 100,
-      "missing": [],
+      "posted": "~10 hours ago",
+      "age_label": "~10 hours ago",
+      "postedAt": "10 hours ago",
+      "source": "Google Jobs (Jooble)",
+      "match": 75,
+      "missing": [
+        "azure",
+        "ci/cd",
+        "kafka"
+      ],
+      "skills": [
+        "java",
+        "hibernate",
+        "microservices",
+        "react",
+        "sql"
+      ],
+      "url": "https://in.jooble.org/jdp/3815305835947002438?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "applyUrl": "https://in.jooble.org/jdp/3815305835947002438?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "text": "Java Full Stack Developer - React Company Overview:Krazy Mantra HR Solutions Pvt. Ltd. is a premier talent acquisition and human capital management firm dedicated to bridging the gap between high-caliber professionals and industry-leading organizations. Operating across diverse sectors including IT, manufacturing, and financial services, the company specializes in identifying and placing top-tier talent in complex technical roles. With a focus on precision and long-term career alignment, Krazy Mantra serves as a strategic partner for enterprises looking to scale their engineering capabilities and drive digital transformation.Role Overview:As a Java Full Stack Developer, you will serve as a technical anchor for high-impact enterprise projects, overseeing the end-to-end development lifecycle",
+      "workMode": "Hybrid",
+      "experience": "Not stated",
+      "salary": "Not stated"
+    },
+    {
+      "title": "Product Software Engineer (Full Stack Developer) (Pune)",
+      "company": "Wolters Kluwer",
+      "location": "Pune, Maharashtra",
+      "posted": "~14 hours ago",
+      "age_label": "~14 hours ago",
+      "postedAt": "14 hours ago",
+      "source": "Google Jobs (Kit Job)",
+      "match": 84,
+      "missing": [
+        "aws",
+        "azure",
+        "ci/cd",
+        "gcp",
+        "kubernetes"
+      ],
       "skills": [
         "java",
         "spring boot",
         "spring",
-        "hibernate"
+        "microservices",
+        "rest",
+        "sql",
+        "docker",
+        "git",
+        "junit"
       ],
-      "url": "https://in.jobrapido.com/jobpreview/3528094237763567616?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-      "applyUrl": "https://in.jobrapido.com/jobpreview/3528094237763567616?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-      "text": "Java Developer @ Infosys (Pune) ## Job highlights - 4-12 years experience in Java, Core Java, J2EE, Spring Boot, Hibernate with Btech/BE, Mtech/ME, BCA/MCA, or BSC/MSC - Develop and maintain Java-based applications using Spring Boot and Hibernate Job description: Hiring Java Developer with experience range 4 to 12 Years Skills: Java, Core Java, J2EE, Spring boot,Hibernate Education: Btech/BE, Mtech/ME, BCA/MCA, BSC/MSC Location: Bangalore/Pune/Hyderabad/Chennai/Chandigarh",
+      "url": "https://www.kitjob.in/job/358979240/product-software-engineer-full-stack-developer-pune?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "applyUrl": "https://www.kitjob.in/job/358979240/product-software-engineer-full-stack-developer-pune?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "text": "Product Software Engineer (Full Stack Developer) (Pune) Product Software Engineer About the Role We are looking for a Product Software Engineer (Full Stack Developer) with 3+ years of experience in building enterprise applications using Java, Spring Boot, Microservices, REST APIs, and SQL Server. In this role, you will deliver scalable, secure, and reliable software solutions across the application lifecycle. You will contribute to feature development, automation, performance optimization, and continuous improvement while leveraging contemporary AI-assisted engineering tools to enhance productivity and software quality. Key Responsibilities - Build and enhance Java/Spring applications, microservices, and REST APIs. - Deliver high-quality, maintainable, and secure software solutions. - Work",
+      "workMode": "WFO",
+      "experience": "Not stated",
+      "salary": "Not stated"
+    },
+    {
+      "title": "Java, Java Springboot/Consultant Specialist (Pune)",
+      "company": "HSBC",
+      "location": "Pune, Maharashtra",
+      "posted": "~14 hours ago",
+      "age_label": "~14 hours ago",
+      "postedAt": "14 hours ago",
+      "source": "Google Jobs (Jobrapido.com)",
+      "match": 79,
+      "missing": [],
+      "skills": [
+        "java",
+        "react",
+        "javascript"
+      ],
+      "url": "https://in.jobrapido.com/jobpreview/8962848272465002496?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "applyUrl": "https://in.jobrapido.com/jobpreview/8962848272465002496?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "text": "Java, Java Springboot/Consultant Specialist (Pune) Some careers shine brighter than others. If you’re looking for a career that will help you stand out, join HSBC and fulfil your potential. Whether you want a career that could take you to the top, or simply take you in an exciting new direction, HSBC offers opportunities, support and rewards that will take you further. HSBC is one of the largest banking and financial services organisations in the world, with operations in 64 countries and territories. We aim to be where the growth is, enabling businesses to thrive and economies to prosper, and, ultimately, helping people to fulfil their hopes and realise their ambitions. We are currently seeking an experienced professional to join our team in the role of Consultant Specialist The Opportuni",
+      "workMode": "Not stated",
+      "experience": "Not stated",
+      "salary": "Not stated"
+    },
+    {
+      "title": "Java Engineer – Spring Boot, GraphQL (Pune)",
+      "company": "Synechron",
+      "location": "Pune, Maharashtra",
+      "posted": "~14 hours ago",
+      "age_label": "~14 hours ago",
+      "postedAt": "14 hours ago",
+      "source": "Google Jobs (Jobrapido.com)",
+      "match": 75,
+      "missing": [
+        "angular",
+        "aws",
+        "azure",
+        "ci/cd"
+      ],
+      "skills": [
+        "java",
+        "spring boot",
+        "spring",
+        "microservices",
+        "rest"
+      ],
+      "url": "https://in.jobrapido.com/jobpreview/4696602419205767168?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "applyUrl": "https://in.jobrapido.com/jobpreview/4696602419205767168?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "text": "Java Engineer – Spring Boot, GraphQL (Pune) ****Job Summary**** Synechron is seeking an experienced **Backend Java Developer / Technical Lead** with strong expertise in Java, Spring Boot microservices, cloud technologies, and modern software engineering practices. The role will lead a team of 5+ software engineers while designing, developing, and delivering scalable enterprise applications. The position will focus on Spring Boot microservices, GraphQL APIs, NoSQL DocumentDB solutions, Angular 20 collaboration, Azure Active Directory integration, AWS infrastructure, CI/CD, monitoring, and application reliability. This role will contribute to business objectives by delivering secure, maintainable, and high-performing applications, improving engineering quality, supporting cloud-native develo",
       "workMode": "Not stated",
       "experience": "Not stated",
       "salary": "Not stated"
