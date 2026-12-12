@@ -1,77 +1,60 @@
 {
-  "updatedAt": "2026-12-11T18:36:13+00:00",
+  "updatedAt": "2026-12-12T17:15:22+00:00",
   "jobs": [
     {
-      "title": "IoS Mobile developer",
-      "company": "Avaloq",
+      "title": "Senior Software Engineer - Java Full Stack React/Angular",
+      "company": "Mastercard",
       "location": "Pune, Maharashtra",
-      "posted": "~9 hours ago",
-      "age_label": "~9 hours ago",
-      "postedAt": "9 hours ago",
-      "source": "Google Jobs (LinkedIn)",
-      "match": 79,
-      "missing": [
-        "jenkins"
-      ],
-      "skills": [
-        "java",
-        "git"
-      ],
-      "url": "https://in.linkedin.com/jobs/view/ios-mobile-developer-at-avaloq-4500136062?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-      "applyUrl": "https://in.linkedin.com/jobs/view/ios-mobile-developer-at-avaloq-4500136062?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-      "text": "IoS Mobile developer Strong proven track record of iOS app development in multiple frameworks as well as Objective-C and Swift, different version of iOS SDK, and the libraries available for common tasksMinimum of 5+years of experience in IoS App developmentStrong proven track record of Kotlin Multiplatform development or a strong background in Kotlin/Java tech stackExperience in continuous integration and principles of clean code and apply them effectivelyProficiency in code versioning tools, iOS design principles, application interface guidelines and iOS back-end servicesYou write readable code and do refactoring where necessary and practical experience with test driven development (TDD) and Understand of Apple’s iOS design principles and interface guidelines, DDD and best practicesExperi",
-      "workMode": "Not stated",
-      "experience": "Not stated",
-      "salary": "Not stated"
-    },
-    {
-      "title": "Developer- JAVA,HANA, BDC,SAC (Pune)",
-      "company": "Leading",
-      "location": "Pune, Maharashtra",
-      "posted": "~19 hours ago",
-      "age_label": "~19 hours ago",
-      "postedAt": "19 hours ago",
-      "source": "Google Jobs (Jobrapido.com)",
-      "match": 80,
-      "missing": [],
-      "skills": [
-        "java",
-        "rest",
-        "sql"
-      ],
-      "url": "https://in.jobrapido.com/jobpreview/7179425293927448576?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-      "applyUrl": "https://in.jobrapido.com/jobpreview/7179425293927448576?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-      "text": "Developer- JAVA,HANA, BDC,SAC (Pune) We help the world run better At SAP, we keep it simple: you bring your best to us, and we'll bring out the best in you. We're builders touching over 20 industries and 80% of global commerce, and we need your unique talents to help shape what's next. The work is challenging – but it matters. You'll find a place where you can be yourself, prioritize your wellbeing, and truly belong. What's in it for you? Constant learning, skill growth, great benefits, and a team that wants you to grow and succeed. What You'll Build As a Developer, you will contribute to the design, development, and support of enterprise-grade applications and data solutions. You will work closely with technical and business teams to deliver scalable, high-quality solutions that drive bus",
-      "workMode": "Not stated",
-      "experience": "Not stated",
-      "salary": "Not stated"
-    },
-    {
-      "title": "Java Engineer Spring Boot, GraphQL & AWS (Pune)",
-      "company": "Leading",
-      "location": "Pune, Maharashtra",
-      "posted": "~19 hours ago",
-      "age_label": "~19 hours ago",
-      "postedAt": "19 hours ago",
-      "source": "Google Jobs (Jobrapido.com)",
-      "match": 75,
+      "posted": "~17 hours ago",
+      "age_label": "~17 hours ago",
+      "postedAt": "17 hours ago",
+      "source": "Google Jobs (Careers At Mastercard)",
+      "match": 87,
       "missing": [
         "angular",
-        "aws",
-        "azure",
-        "ci/cd"
+        "ci/cd",
+        "kafka"
       ],
       "skills": [
         "java",
         "spring boot",
         "spring",
         "microservices",
-        "rest"
+        "react"
       ],
-      "url": "https://in.jobrapido.com/jobpreview/3889904206923956224?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-      "applyUrl": "https://in.jobrapido.com/jobpreview/3889904206923956224?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-      "text": "Java Engineer Spring Boot, GraphQL & AWS (Pune) Job Summary Synechron is seeking an experienced Backend Java Developer / Technical Lead with strong expertise in Java, Spring Boot microservices, cloud technologies, and modern software engineering practices. The role will lead a team of 5+ software engineers while designing, developing, and delivering scalable enterprise applications. The position will focus on Spring Boot microservices, GraphQL APIs, NoSQL DocumentDB solutions, Angular 20 collaboration, Azure Active Directory integration, AWS infrastructure, CI/CD, monitoring, and application reliability. This role will contribute to business objectives by delivering secure, maintainable, and high-performing applications, improving engineering quality, supporting cloud-native development, a",
+      "url": "https://careers.mastercard.com/us/en/job/R-294357/Senior-Software-Engineer-Java-Full-Stack-React-Angular?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "applyUrl": "https://careers.mastercard.com/us/en/job/R-294357/Senior-Software-Engineer-Java-Full-Stack-React-Angular?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "text": "Senior Software Engineer - Java Full Stack React/Angular Our Purpose Mastercard powers economies and empowers people in 200+ countries and territories worldwide. Together with our customers, we’re helping build a sustainable economy where everyone can prosper. We support a wide range of digital payments choices, making transactions secure, simple, smart and accessible. Our technology and innovation, partnerships and networks combine to deliver a unique set of products and services that help people, businesses and governments realize their greatest potential. Title and Summary Senior Software Engineer - Java Full Stack React/Angular Who is Mastercard? Mastercard is a global technology company in the payments industry. Our mission is to connect and power an inclusive, digital economy that be",
       "workMode": "Not stated",
+      "experience": "Not stated",
+      "salary": "Not stated"
+    },
+    {
+      "title": "Java Backend developers & Leads (Pune)",
+      "company": "Important Group",
+      "location": "Pune, Maharashtra",
+      "posted": "~17 hours ago",
+      "age_label": "~17 hours ago",
+      "postedAt": "17 hours ago",
+      "source": "Google Jobs (Jobrapido.com)",
+      "match": 86,
+      "missing": [
+        "aws",
+        "kubernetes",
+        "oracle"
+      ],
+      "skills": [
+        "java",
+        "spring boot",
+        "spring",
+        "hibernate",
+        "microservices",
+        "sql"
+      ],
+      "url": "https://in.jobrapido.com/jobpreview/2726426840934645760?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "applyUrl": "https://in.jobrapido.com/jobpreview/2726426840934645760?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "text": "Java Backend developers & Leads (Pune) Java Backend Developers & Leads Location: Pune – Shivaji Nagar Duration: Full time (Permanent) Experience for Developers: 6 to 8 Years Experience for Lead: 10 to 14 Years Number of Positions for Lead: 10 Number of Positions for Developers: 25 Mandatory Skills: Java 8, Spring Boot, Microservices API, Kubernetes, AWS (Banking domain experience is essential). Key Qualifications and Responsibilities: We are seeking experienced Java Backend Developers and Leads to join our dynamic team in Pune – Shivaji Nagar. In these roles, you will play a crucial part in developing and leading Java-based solutions for our banking domain projects. If you are passionate about Java development, have a strong background in Microservices, and are eager to work with cutting-e",
+      "workMode": "Remote",
       "experience": "Not stated",
       "salary": "Not stated"
     }
