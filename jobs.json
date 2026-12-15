@@ -1,4 +1,150 @@
 {
-  "updatedAt": "2026-12-14T17:55:01+00:00",
-  "jobs": []
+  "updatedAt": "2026-12-15T22:02:56+00:00",
+  "jobs": [
+    {
+      "title": "Sr. Java Full Stack Engineer- Pune",
+      "company": "Capco",
+      "location": "Pune, Maharashtra",
+      "posted": "~22 hours ago",
+      "age_label": "~22 hours ago",
+      "postedAt": "22 hours ago",
+      "source": "Google Jobs (Glassdoor)",
+      "match": 85,
+      "missing": [
+        "angular",
+        "aws",
+        "azure",
+        "ci/cd",
+        "kubernetes"
+      ],
+      "skills": [
+        "java",
+        "spring boot",
+        "spring",
+        "microservices",
+        "rest",
+        "react",
+        "javascript",
+        "sql",
+        "docker",
+        "git"
+      ],
+      "url": "https://www.glassdoor.co.in/job-listing/jv?jl=1010354542090&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "applyUrl": "https://www.glassdoor.co.in/job-listing/jv?jl=1010354542090&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "text": "Sr. Java Full Stack Engineer- Pune Job Title: Sr. Java Full Stack Engineer About Us \"Capco, a Wipro company, is a global technology and management consulting firm. Awarded with Consultancy of the year in the British Bank Award and has been ranked Top 100 Best Companies for Women in India 2022 by Avtar & Seramount. With our presence across 32 cities across globe, we support 100+ clients across banking, financial and Energy sectors. We are recognized for our deep transformation execution and delivery. WHY JOIN CAPCO? You will work on engaging projects with the largest international and local banks, insurance companies, payment service providers and other key players in the industry. The projects that will transform the financial services industry. MAKE AN IMPACT Innovative thinking, delivery",
+      "workMode": "Hybrid",
+      "experience": "Not stated",
+      "salary": "Not stated"
+    },
+    {
+      "title": "Software Engineer (Database Developer)",
+      "company": "Mastercard",
+      "location": "Pune, Maharashtra",
+      "posted": "~22 hours ago",
+      "age_label": "~22 hours ago",
+      "postedAt": "22 hours ago",
+      "source": "Google Jobs (Mastercard Careers)",
+      "match": 79,
+      "missing": [
+        "oracle"
+      ],
+      "skills": [
+        "java",
+        "sql"
+      ],
+      "url": "https://careers.mastercard.com/us/en/job/R-294983/Software-Engineer-Database-Developer?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "applyUrl": "https://careers.mastercard.com/us/en/job/R-294983/Software-Engineer-Database-Developer?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "text": "Software Engineer (Database Developer) About Mastercard Mastercard is a trusted partner for the world’s economies. Across payments, we build, power and secure solutions that move value—from money and data to insights and digital assets, at scale. Through our global network, technology and standards, and together with our partners, we connect and empower people, businesses and governments across 200+ countries and territories to participate with confidence, unlock opportunity, and realize their potential. Because realizing potential is priceless. Title and Summary Software Engineer (Database Developer) Overview We are seeking a Software Engineer (Oracle Developer) to join our engineering organisation based in Pune. This role operates within a globally distributed delivery model, partnering ",
+      "workMode": "Not stated",
+      "experience": "Not stated",
+      "salary": "Not stated"
+    },
+    {
+      "title": "Java Developer (Microservices & Springboot)",
+      "company": "Coltigent Technology Services Pvt Ltd",
+      "location": "Pune, Maharashtra",
+      "posted": "~22 hours ago",
+      "age_label": "~22 hours ago",
+      "postedAt": "22 hours ago",
+      "source": "Google Jobs (JobLeads)",
+      "match": 77,
+      "missing": [
+        "ci/cd",
+        "kafka",
+        "kubernetes",
+        "rabbitmq"
+      ],
+      "skills": [
+        "java",
+        "spring boot",
+        "spring",
+        "hibernate",
+        "jpa",
+        "microservices",
+        "rest",
+        "sql",
+        "docker",
+        "git"
+      ],
+      "url": "https://www.jobleads.com/in/job/java-developer-microservices-springboot--pune--e53e25033f75514990d9f8acd8ec6b12c?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "applyUrl": "https://www.jobleads.com/in/job/java-developer-microservices-springboot--pune--e53e25033f75514990d9f8acd8ec6b12c?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "text": "Java Developer (Microservices & Springboot) We are looking for experienced Java Developers with strong hands‑on expertise in Java, Spring Boot, and Microservices architecture. The ideal candidates should have experience in developing scalable, high-performance enterprise applications and working in collaborative development environments. Responsibilities Design, develop, and maintain enterprise-level applications using Java and Spring Boot. Develop and implement microservices-based architectures. Build and integrate RESTful APIs and backend services. Write clean, efficient, reusable, and maintainable code. Work with databases and optimize application performance. Troubleshoot, debug, and resolve technical issues. Collaborate with cross-functional teams, including QA, DevOps, and product te",
+      "workMode": "Not stated",
+      "experience": "Not stated",
+      "salary": "₹9L–₹15L a year"
+    },
+    {
+      "title": "JAVA / Spring Boot Developer",
+      "company": "Luxoft",
+      "location": "Pune, Maharashtra",
+      "posted": "~22 hours ago",
+      "age_label": "~22 hours ago",
+      "postedAt": "22 hours ago",
+      "source": "Google Jobs (JobLeads)",
+      "match": 77,
+      "missing": [
+        "azure",
+        "kubernetes"
+      ],
+      "skills": [
+        "java",
+        "spring boot",
+        "spring",
+        "sql",
+        "docker"
+      ],
+      "url": "https://www.jobleads.com/in/job/java-spring-boot-developer--pune--e787abec281abf1748f35f99282fc15eb?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "applyUrl": "https://www.jobleads.com/in/job/java-spring-boot-developer--pune--e787abec281abf1748f35f99282fc15eb?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "text": "JAVA / Spring Boot Developer Job DescriptionProject Description:Join a mission critical portfolio management platform team within a leading Swiss investment bank. You will contribute to a mature, high-performance production system and help elevate team efficiency through shared tools and best practices. Responsibilities:Develop, enhance, and maintain core components of a Linux first portfolio management platform.Implement automation solutions to improve system reliability, performance, and operational efficiency.Collaborate closely with senior engineers, follow established direction, and deliver high-quality, well-tested code.Contribute ideas and improvements while supporting team standards, workflows, and engineering practices.Participate in continuous improvement of the platform.Mandator",
+      "workMode": "Not stated",
+      "experience": "Not stated",
+      "salary": "₹14L–₹24L a year"
+    },
+    {
+      "title": "Software Specialist ( Java Developer)",
+      "company": "PTC Software (India) Private Limited",
+      "location": "Pune, Maharashtra",
+      "posted": "~22 hours ago",
+      "age_label": "~22 hours ago",
+      "postedAt": "22 hours ago",
+      "source": "Google Jobs (Workday)",
+      "match": 76,
+      "missing": [
+        "angular",
+        "oracle"
+      ],
+      "skills": [
+        "java",
+        "rest",
+        "javascript",
+        "jquery"
+      ],
+      "url": "https://ptc.wd1.myworkdayjobs.com/en-US/PTC/job/Software-Specialist---Java-Developer-_JR113175?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "applyUrl": "https://ptc.wd1.myworkdayjobs.com/en-US/PTC/job/Software-Specialist---Java-Developer-_JR113175?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "text": "Software Specialist ( Java Developer) Our world is transforming, and PTC is leading the way. Our software brings the physical and digital worlds together, enabling companies to improve operations, create better products, and empower people in all aspects of their business. Our people make all the difference in our success. Today, we are a global team of nearly 7,000 and our main objective is to create opportunities for our team members to explore, learn, and grow – all while seeing their ideas come to life and celebrating the differences that make us who we are and the work we do possible. Job Description Your Role Lead architecture, design, development and coordination of software development projects and work teams. Provides technical and project management support to project team member",
+      "workMode": "Not stated",
+      "experience": "Not stated",
+      "salary": "Not stated"
+    }
+  ]
 }
