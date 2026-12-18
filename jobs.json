@@ -1,27 +1,4 @@
 {
-  "updatedAt": "2026-12-17T08:46:44+00:00",
-  "jobs": [
-    {
-      "title": "Middle Java Developer 3",
-      "company": "EPAM Systems",
-      "location": "Pune, Maharashtra",
-      "posted": "~9 hours ago",
-      "age_label": "~9 hours ago",
-      "postedAt": "9 hours ago",
-      "source": "Google Jobs (Shine)",
-      "match": 100,
-      "missing": [],
-      "skills": [
-        "java",
-        "microservices",
-        "sql"
-      ],
-      "url": "https://www.shine.com/jobs/middle-java-developer-3/epam-systems/20279968?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-      "applyUrl": "https://www.shine.com/jobs/middle-java-developer-3/epam-systems/20279968?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-      "text": "Middle Java Developer 3 We are looking for Java developers with strong knowledge and experience with microservices. We are looking for the candidates with 4+ years of relevant experience. We are looking for a Middle Java Developer to help deliver reliable backend services using Java, SQL, and microservice architecture style. You will work closely with your team to build and improve core service componentsapply now to join us. Responsibilities Design backend services using JavaBuild microservices aligned with microservice architecture styleImplement data access logic using SQLDevelop and maintain service APIsIntegrate services with internal componentsOptimize service performance and reliabilityCollaborate with your team to deliver featuresRequirements 2+ years of Java development experience",
-      "workMode": "Remote",
-      "experience": "Not stated",
-      "salary": "Not stated"
-    }
-  ]
+  "updatedAt": "2026-12-18T08:41:02+00:00",
+  "jobs": []
 }
