@@ -1,4 +1,59 @@
 {
-  "updatedAt": "2026-12-18T08:41:02+00:00",
-  "jobs": []
+  "updatedAt": "2026-12-19T08:26:06+00:00",
+  "jobs": [
+    {
+      "title": "Low Latency Java Developer",
+      "company": "CareerNet Technologies Pvt Ltd",
+      "location": "Pune, Maharashtra",
+      "posted": "~8 hours ago",
+      "age_label": "~8 hours ago",
+      "postedAt": "8 hours ago",
+      "source": "Google Jobs (Iitjobs)",
+      "match": 92,
+      "missing": [
+        "ci/cd"
+      ],
+      "skills": [
+        "java",
+        "microservices"
+      ],
+      "url": "https://www.iitjobs.com/job/low-latency-java-developer-pune-maharashtra-india-739255?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "applyUrl": "https://www.iitjobs.com/job/low-latency-java-developer-pune-maharashtra-india-739255?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "text": "Low Latency Java Developer Design and build ultra-low latency Java systems for high-performance trading environments. This role is on-site. Responsibilities Design and develop low latency solutions on the Java stack. Build client connectivity platforms for global trading systems. Implement business requirements with strict coding, testing, and debugging standards. Collaborate with QA and infrastructure teams to troubleshoot issues. Maintain system stability and provide ongoing support. Required Skills 5+ years of experience in Low Latency Java Stack. Strong proficiency in Core Java and Microservices architecture. Proven experience building ultra-low latency platforms. Hands-on experience with FIX Protocol and Binary Protocols. Comfortable working in Unix/Linux environments. Experience with",
+      "workMode": "WFO",
+      "experience": "Not stated",
+      "salary": "Not stated"
+    },
+    {
+      "title": "Senior Full Stack Engineer",
+      "company": "Cyient",
+      "location": "Pimpri-Chinchwad, Maharashtra",
+      "posted": "~22 hours ago",
+      "age_label": "~22 hours ago",
+      "postedAt": "22 hours ago",
+      "source": "Google Jobs (LinkedIn)",
+      "match": 79,
+      "missing": [
+        "angular",
+        "aws",
+        "ci/cd",
+        "kubernetes",
+        "terraform"
+      ],
+      "skills": [
+        "java",
+        "microservices",
+        "rest",
+        "react",
+        "javascript",
+        "docker"
+      ],
+      "url": "https://in.linkedin.com/jobs/view/senior-full-stack-engineer-at-cyient-4493858819?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "applyUrl": "https://in.linkedin.com/jobs/view/senior-full-stack-engineer-at-cyient-4493858819?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "text": "Senior Full Stack Engineer Technical Skills Strong experience in Angular, TypeScript, JavaScript, HTML, and CSS. Experience with React and modern frontend development practices. Proficiency in backend development using Python, Rust, Java. Experience developing REST APIs, microservices, and enterprise-grade applications. Strong understanding of relational databases, data modeling, and application architecture. Hands-on experience with Docker, Kubernetes, and cloud-native development. Experience with AWS cloud services and hybrid/on-prem deployment environments. Knowledge of CI/CD pipelines, DevOps practices, and software delivery automation. Experience implementing audit logging, security controls, and observability solutions. Familiarity with Infrastructure as Code tools such as Terraform ",
+      "workMode": "Hybrid",
+      "experience": "Not stated",
+      "salary": "Not stated"
+    }
+  ]
 }
