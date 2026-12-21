@@ -1,37 +1,4 @@
 {
-  "updatedAt": "2026-12-20T08:40:23+00:00",
-  "jobs": [
-    {
-      "title": "Agentic AI Java Developer",
-      "company": "Quest Global",
-      "location": "Pune, Maharashtra",
-      "posted": "~9 hours ago",
-      "age_label": "~9 hours ago",
-      "postedAt": "9 hours ago",
-      "source": "Google Jobs (Quest Global)",
-      "match": 82,
-      "missing": [
-        "aws",
-        "azure",
-        "ci/cd",
-        "jenkins",
-        "kubernetes"
-      ],
-      "skills": [
-        "java",
-        "spring boot",
-        "spring",
-        "microservices",
-        "mysql",
-        "docker",
-        "junit"
-      ],
-      "url": "https://careers.quest-global.com/global/en/job/P-125230/Agentic-AI-Java-Developer?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-      "applyUrl": "https://careers.quest-global.com/global/en/job/P-125230/Agentic-AI-Java-Developer?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-      "text": "Agentic AI Java Developer Job Requirements Candidate must demonstrate proficiency in Agentic AI development, including creating autonomous agents, integrating tools and APIs, implementing multi-step workflows, and effectively utilizing AI-powered coding agents (CLI and IDE-based) to enhance engineering productivity and software quality Work Experience 6+ years of commercial back-end development experience * Strong hands-on experience with Java 8+, with Java 17 exposure preferred * Deep expertise with Spring Boot, microservices, and event-driven distributed architectures * Solid experience designing and building RESTful APIs * Working knowledge of Docker and container-based deployment * Practical experience with AWS, including Lambda, SNS, SQS, DynamoDB, and KMS * Hands-on experience with M",
-      "workMode": "Not stated",
-      "experience": "Not stated",
-      "salary": "Not stated"
-    }
-  ]
+  "updatedAt": "2026-12-21T09:31:34+00:00",
+  "jobs": []
 }
