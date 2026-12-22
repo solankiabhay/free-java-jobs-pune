@@ -1,4 +1,41 @@
 {
-  "updatedAt": "2026-12-21T09:31:34+00:00",
-  "jobs": []
+  "updatedAt": "2026-12-22T09:26:27+00:00",
+  "jobs": [
+    {
+      "title": "Senior Java Full Stack Developer - Java/Spring Boot",
+      "company": "V4 Info",
+      "location": "Pune, Maharashtra",
+      "posted": "~4 hours ago",
+      "age_label": "~4 hours ago",
+      "postedAt": "4 hours ago",
+      "source": "Google Jobs (Jooble)",
+      "match": 73,
+      "missing": [
+        "aws",
+        "azure",
+        "ci/cd",
+        "kubernetes",
+        "oracle",
+        "postgresql"
+      ],
+      "skills": [
+        "java",
+        "spring boot",
+        "spring",
+        "spring mvc",
+        "microservices",
+        "rest",
+        "javascript",
+        "sql",
+        "docker",
+        "git"
+      ],
+      "url": "https://in.jooble.org/jdp/-6333970909855092793?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "applyUrl": "https://in.jooble.org/jdp/-6333970909855092793?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "text": "Senior Java Full Stack Developer - Java/Spring Boot Roles & Responsibilities:- Design, develop, and maintain scalable applications using Java 11/17/21 and Spring Boot.- Develop backend services using Spring MVC, Spring Security, and Spring Data.- Build responsive and user-friendly interfaces using Photon UI, TypeScript, JavaScript, HTML5, and CSS3.- Design, develop, and integrate RESTful APIs and microservices.- Work with relational databases such as Oracle, SQL Server, and PostgreSQL.- Implement authentication and authorization mechanisms using ForgeRock, Microsoft Entra ID, OAuth 2.0, OIDC, and SAML.- Build new applications from scratch and lead or contribute to application modernization and migration projects.- Work with cloud platforms such as AWS and Azure.- Use Docker, Kubernetes, Gi",
+      "workMode": "Not stated",
+      "experience": "Not stated",
+      "salary": "Not stated"
+    }
+  ]
 }
