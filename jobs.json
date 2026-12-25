@@ -1,4 +1,64 @@
 {
-  "updatedAt": "2026-12-24T09:13:24+00:00",
-  "jobs": []
+  "updatedAt": "2026-12-25T09:24:18+00:00",
+  "jobs": [
+    {
+      "title": "React JS Developer - Java",
+      "company": "Photon",
+      "location": "Pune, Maharashtra",
+      "posted": "~19 hours ago",
+      "age_label": "~19 hours ago",
+      "postedAt": "19 hours ago",
+      "source": "Google Jobs (Jooble)",
+      "match": 79,
+      "missing": [
+        "angular",
+        "oracle",
+        "postgresql"
+      ],
+      "skills": [
+        "java",
+        "spring boot",
+        "spring",
+        "react",
+        "javascript",
+        "mysql",
+        "sql"
+      ],
+      "url": "https://in.jooble.org/rjdp/2648386369805005393?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "applyUrl": "https://in.jooble.org/rjdp/2648386369805005393?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "text": "React JS Developer - Java About this role Job Title: Java Developer Skillset Desired skills Java Developer Html, CSS, Javascript, React, Typescript, Core java, Spring, Springboot, Hibernet, RestAPI, Any Database. Location: Pune Experience: 5+ years Responsibilities: Design, develop, and maintain Java applications using industry best practices. Develop and maintain RESTful APIs. Work with various databases (e.g., MySQL, PostgreSQL, Oracle) to store and retrieve data. Participate in all phases of the software development lifecycle, including requirements gathering, design, development, testing, and deployment. 1 Troubleshoot and debug application issues. Collaborate effectively with other developers, testers, and product managers. Stay up to date with the latest Java technologies and industr",
+      "workMode": "Not stated",
+      "experience": "Not stated",
+      "salary": "Not stated"
+    },
+    {
+      "title": "Java-Spring Boot-Full Stack Cloud & AI Senior Engineer",
+      "company": "Dassault Systèmes",
+      "location": "Pimpri-Chinchwad, Maharashtra",
+      "posted": "~21 hours ago",
+      "age_label": "~21 hours ago",
+      "postedAt": "21 hours ago",
+      "source": "Google Jobs (LinkedIn)",
+      "match": 79,
+      "missing": [
+        "aws",
+        "kafka",
+        "kubernetes",
+        "postgresql"
+      ],
+      "skills": [
+        "java",
+        "spring boot",
+        "spring",
+        "react",
+        "mysql"
+      ],
+      "url": "https://in.linkedin.com/jobs/view/java-spring-boot-full-stack-cloud-ai-senior-engineer-at-dassault-syst%C3%A8mes-4506166508?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "applyUrl": "https://in.linkedin.com/jobs/view/java-spring-boot-full-stack-cloud-ai-senior-engineer-at-dassault-syst%C3%A8mes-4506166508?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "text": "Java-Spring Boot-Full Stack Cloud & AI Senior Engineer Unlock your potential with Dassault Systèmes, a global leader in Scientific Software Engineering as Java-Spring Boot-Full Stack Cloud & AI Senior Engineer in Pune! We are seeking a highly skilled Principal Full-Stack Cloud & AI Engineer to drive rapid delivery through AI-assisted software engineering. In this role, you will design, architect, develop and deploy high-performance, cloud-native applications using Java, Spring Boot and React, while seamlessly integrating Generative AI capabilities into our core platform. Role Description & Responsibilities You will lead the development of robust, scalable cloud-native applications using Java and Spring Boot, complemented by TypeScript and React frontends, with deep integration into enterpr",
+      "workMode": "Not stated",
+      "experience": "Not stated",
+      "salary": "Not stated"
+    }
+  ]
 }
